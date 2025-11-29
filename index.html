@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tailwind CSS Project</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            primary: "#3b82f6",
+            secondary: "#1e40af",
+          },
+        },
+      },
+    };
+  </script>
+
+</head>
+
+<body>
+
+  <!-- Header  starts-->
+  <header class="sticky top-0 bg-white z-50 shadow-md">
+    <nav>
+      <div class="container mx-auto px-4 py-2 ">
+        <div class="w-full h-12  flex items-center justify-between">
+          <!-- logo -->
+          <div class="flex items-center h-full">
+            <img src="/assets/logo.webp" alt="Logo" class="h-12 w-12">
+            <a href="#" class="text-xl text-indigo-500 font-medium "><span>BastraVerse</span></a>
+          </div>
+          <!-- Navigation Links -->
+          <div>
+            <ul class="flex items-center gap-6 hidden md:flex">
+              <li><a href="#" class="font-medium text-gray-700 hover:text-blue-500 ">Home</a></li>
+              <li><a href="#" class="font-medium text-gray-700 hover:text-blue-500 ">Products</a></li>
+              <li><a href="#" class="font-medium text-gray-700 hover:text-blue-500 ">Blogs</a></li>
+              <li><a href="#" class="font-medium text-gray-700 hover:text-blue-500 ">About</a></li>
+              <li><a href="#" class="font-medium text-gray-700 hover:text-blue-500 ">Contact</a></li>
+            </ul>
+          </div>
+
+          <!-- login/signup -->
+          <div class="flex items-center">
+            <button class="flex  md:hidden p-2"><i class="fa-solid fa-bars"></i></button>
+            <button class="p-2"><i class="fa-solid fa-user"></i></button>
+            <button class="p-2"><i class="fa-solid fa-moon"></i></button>
+            <button class="p-2"><i class="fa-solid fa-cart-shopping"></i></button>
+          </div>
+
+        </div>
+      </div>
+    </nav>
+  </header>
+  <!-- Header ends -->
+
+
+  <!-- main starts -->
+  <main>
+    <!-- Hero section -->
+    <section class="w-full  bg-gradient-to-r from-blue-50 to-indigo-200">
+      <div class="container mx-auto px-4 py-14">
+        <div class="flex items-center flex-col md:flex-row gap-6">
+          <div class="md:w-1/2 mb-8 ">
+            <h1 class="text-3xl md:text-5xl font-bold text-gray-800 mb-6">Elegant <span
+                class="text-primary">Fashion</span> Products</h1>
+            <p class="text-lg text-gray-600 mb-10">Where modern trends meet refined style — explore clothing that brings
+              out your confidence.<br>
+              Discover carefully crafted designs that blend comfort, elegance, and timeless appeal.<br>
+              Step into fashion that reflects your personality and elevates your everyday look.</p>
+            <div class="flex space-x-4">
+              <button
+                class="text-white bg-blue-700 px-6 py-2 rounded-lg hover:bg-blue-600 transition duration-300 ">Shop
+                Now</button>
+              <button
+                class="border border-blue-500 px-6 py-2 rounded-lg hover:bg-blue-700 transition duration-300 ">Learn
+                More</button>
+            </div>
+          </div>
+          <div class=" md:w-1/2">
+            <img class="rounded-lg shadow-lg h-96 object-cover " src="/assets/hero-img.jpg" alt="hero-img">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why choose us? section-->
+    <section class="w-full bg-gradient-to-r from-blue-50 to-indigo-200">
+      <div class="container mx-auto px-4 py-12">
+        <h1 class="text-center text-3xl font-bold mb-10 ">Why Choose Us?</h1>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div
+            class="bg-gray-100 flex flex-col items-center border border-indigo-100 rounded-xl p-6 shadow-sm hover:shadow transition duration-300">
+            <div class="bg-blue-200 rounded-full h-14 w-14 flex items-center justify-center ">
+              <i class="fa-solid fa-truck-fast text-2xl text-primary"></i>
+            </div>
+            <h3 class="text-xl font-semibold my-3 text-gray-800">Free Shipping</h3>
+            <p class="text-gray-600 text-sm">Free Shipping for all orders over Rs.1000 </p>
+          </div>
+          <div
+            class="bg-gray-100 flex flex-col items-center border border-indigo-100 rounded-xl p-6 shadow-sm hover:shadow transition duration-300">
+            <div class="bg-green-200 rounded-full h-14 w-14 flex items-center justify-center">
+              <i class="fa-solid fa-credit-card text-2xl text-green-500"></i>
+            </div>
+            <h3 class="text-xl font-semibold my-3 text-gray-800">Credit Card</h3>
+            <p class="text-gray-600 text-sm">Make safe payment with our encrypted system.</p>
+          </div>
+          <div
+            class="bg-gray-100  flex flex-col items-center border border-indigo-100 rounded-xl p-6 shadow-sm hover:shadow transition duration-300">
+            <div class="bg-orange-200 rounded-full h-14 w-14 flex items-center justify-center">
+              <i class="fa-solid fa-headset text-2xl text-orange-500"></i>
+            </div>
+            <h3 class="text-xl font-semibold my-3 text-gray-800">24/7 support</h3>
+            <p class="text-gray-600 text-sm">Our customer support team is available </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Popular Products section -->
+    <section class="w-full bg-gray-50">
+      <div class="container mx-auto px-4 py-12">
+        <div class="flex items-center justify-between mb-8">
+          <h2 class="text-3xl font-bold text-gray-800 dark:text-white">
+            Popular Products
+          </h2>
+          <a href="#" class="text-primary hover:text-secondary">View all</a>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+          <div class="bg-white rounded-lg shadow-md overflow-hidden hover:-translate-y-1 transition duration-300">
+            <div class="relative">
+              <img src="assets/bastra1.jpeg" alt="img1"
+                class="w-full h-48 object-cover">
+              <span
+                class="absolute top-3 right-3 bg-red-500 text-white text-xs font-medium px-2 py-1 rounded-xl animate-bounce">sale</span>
+            </div>
+            <div class="py-4 px-2">
+              <h3>Bastraa T-shirt </h3>
+              <div class="text-yellow-400 ">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <span class="text-yellow-400">(259)</span>
+              </div>
+              <div class="flex justify-between">
+                <div>
+                  <span class="text-gray-800 font-semibold text-lg ">$999</span>
+                  <span class="text-sm text-gray-500 line-through">$1299</span>
+                </div>
+                <button class="bg-primary text-white rounded-full p-2"><i class="fas fa-cart-shopping"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-lg shadow-md overflow-hidden hover:-translate-y-1 transition duration-300">
+            <div class="relative">
+              <img src="assets/bastra2.jpeg" alt="img1"
+                class="w-full h-48 object-cover">
+              <span
+                class="absolute top-3 right-3 bg-red-500 text-white text-xs font-medium px-2 py-1 rounded-xl animate-bounce">sale</span>
+            </div>
+            <div class="py-4 px-2">
+              <h3>Bastraa T-shirt</h3>
+              <div class="text-yellow-400 ">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <span class="text-yellow-400">(259)</span>
+              </div>
+              <div class="flex justify-between">
+                <div>
+                  <span class="text-gray-800 font-semibold text-lg ">$999</span>
+                  <span class="text-sm text-gray-500 line-through">$1299</span>
+                </div>
+                <button class="bg-primary text-white rounded-full p-2"><i class="fas fa-cart-shopping"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="bg-white rounded-lg shadow-md overflow-hidden hover:-translate-y-1 transition duration-300">
+            <div class="relative">
+              <img src="assets/bastra4.jpeg" alt="img1"
+                class="w-full h-48 object-cover">
+              <span
+                class="absolute top-3 right-3 bg-red-500 text-white text-xs font-medium px-2 py-1 rounded-xl animate-bounce">sale</span>
+            </div>
+            <div class="py-4 px-2">
+              <h3>Bastraa T-shirt</h3>
+              <div class="text-yellow-400 ">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <span class="text-yellow-400">(259)</span>
+              </div>
+              <div class="flex justify-between">
+                <div>
+                  <span class="text-gray-800 font-semibold text-lg ">$999</span>
+                  <span class="text-sm text-gray-500 line-through">$1299</span>
+                </div>
+                <button class="bg-primary text-white rounded-full p-2"><i class="fas fa-cart-shopping"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="bg-white rounded-lg shadow-md overflow-hidden hover:-translate-y-1 transition duration-300">
+            <div class="relative">
+              <img src="assets/bastra1.jpeg" alt="img1"
+                class="w-full h-48 object-cover">
+              <span
+                class="absolute top-3 right-3 bg-red-500 text-white text-xs font-medium px-2 py-1 rounded-xl animate-bounce">sale</span>
+            </div>
+            <div class="py-4 px-2">
+              <h3>Bastraa T-shirt</h3>
+              <div class="text-yellow-400 ">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <span class="text-yellow-400">(259)</span>
+              </div>
+              <div class="flex justify-between">
+                <div>
+                  <span class="text-gray-800 font-semibold text-lg ">$999</span>
+                  <span class="text-sm text-gray-500 line-through">$1299</span>
+                </div>
+                <button class="bg-primary text-white rounded-full p-2"><i class="fas fa-cart-shopping"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Product -->
+    <section class="w-full bg-white">
+      <div class="container mx-auto px-4 py-12">
+        <div class="bg-gradient-to-r from-blue-500 to-indigo-600 rounded-2xl shadow-lg overflow-hidden">
+          <div class="flex items-center justify-between flex-col md:flex-row">
+            <div class="md:w-1/2  p-8 lg:p-12">
+              <h2 class="font-bold text-white text-4xl mb-4">Bastraa Premium Hoodie</h2>
+              <p class="text-white mb-6">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sapiente maxime
+                corporis reiciendis ipsam rerum ipsa doloremque explicabo ipsum distinctio numquam expedita culpa est ab
+                atque quo, eos ea repudiandae quos!
+              </p>
+              <div class="text-yellow-500 font-bold mb-4">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <span class="text-gray-200 text-sm ml-2 ">5/5 from (1524) reviews</span>
+              </div>
+              <div class="flex items-center mb-6">
+                <div>
+                  <span class="text-white font-bold text-3xl  ">$1299</span>
+                  <span class="text-sm text-blue-300 line-through text-3xl mr-4">$1599</span>
+                  <span class="bg-red-500 px-4 py-2 rounded-md text-white font-semibold">20% OFF</span>
+                </div>
+              </div>
+              <div class="flex space-x-2 ">
+                <button
+                  class="bg-white text-primary hover:bg-gray-100 px-6 py-2 rounded-lg font-semibold transition duration-100 ">BUY
+                  NOW <i class="fas fa-cart-shopping"></i></button>
+                <button
+                  class="border border-1  text-white hover:bg-white hover:text-primary  px-6 py-2 rounded-lg font-semibold transition duration-100 ">LEARN
+                  MORE</button>
+
+              </div>
+            </div>
+            <div class="md:w-1/2 flex items-center justify-center p-8 lg:p-12">
+              <img src="assets/bastra5.jpeg" alt=""
+                class="w-full max-w-md" />
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="w-full ">
+      <div class="container mx-auto px-2 py-12">
+        <h2 class="text-3xl font-bold text-center text-gray-800 mb-12 ">What Our Customers Say</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div class="  bg-white rounded-xl p-6 shadow hover:-translate-y-1 transition duration-100">
+            <div class="flex items-center space-x-4 mb-2">
+              <img src="https://images.unsplash.com/photo-1701615004837-40d8573b6652?q=80&w=120" alt="user"
+                class="w-12 h-12 rounded-full object-cover">
+              <div>
+                <h4>John Doe</h4>
+                <div class="text-yellow-500 font-bold ">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                </div>
+              </div>
+            </div>
+            <p class="text-gray-600 text-justify">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Unde amet,
+              molestias est a
+              doloremque fugiat neque eum error. Voluptate magnam tempore nostrum doloribus quia necessitatibus
+              dolore! Quo dicta aut itaque! Lorem ipsum dolor sit amet consectetur adipisicing elit. Ullam esse
+              corporis, nemo, repellat totam, fugit inventore laudantium et placeat explicabo exercitationem iure
+              dignissimos.
+              Explicabo ad minus ducimus nobis illo itaque?
+            </p>
+          </div>
+          <div class="  bg-white rounded-xl p-6 shadow hover:-translate-y-1 transition duration-100">
+            <div class="flex items-center space-x-4 mb-2">
+              <img src="https://images.unsplash.com/photo-1701615004837-40d8573b6652?q=80&w=120" alt="user"
+                class="w-12 h-12 rounded-full object-cover">
+              <div>
+                <h4>John Doe</h4>
+                <div class="text-yellow-500 font-bold ">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                </div>
+              </div>
+            </div>
+            <p class="text-gray-600 text-justify">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Unde amet,
+              molestias est a
+              doloremque fugiat neque eum error. Voluptate magnam tempore nostrum doloribus quia necessitatibus
+              dolore! Quo dicta aut itaque! Lorem ipsum dolor sit amet consectetur adipisicing elit. Ullam esse
+              corporis, nemo, repellat totam, fugit inventore laudantium et placeat explicabo exercitationem iure
+              dignissimos.
+              Explicabo ad minus ducimus nobis illo itaque?
+            </p>
+          </div>
+          <div class="  bg-white rounded-xl p-6 shadow hover:-translate-y-1 transition duration-100">
+            <div class="flex items-center space-x-4 mb-2">
+              <img src="https://images.unsplash.com/photo-1701615004837-40d8573b6652?q=80&w=120" alt="user"
+                class="w-12 h-12 rounded-full object-cover">
+              <div>
+                <h4>John Doe</h4>
+                <div class="text-yellow-500 font-bold ">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                </div>
+              </div>
+            </div>
+            <p class="text-gray-800 text-justify">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Unde amet,
+              molestias est a
+              doloremque fugiat neque eum error. Voluptate magnam tempore nostrum doloribus quia necessitatibus
+              dolore! Quo dicta aut itaque! Lorem ipsum dolor sit amet consectetur adipisicing elit. Ullam esse
+              corporis, nemo, repellat totam, fugit inventore laudantium et placeat explicabo exercitationem iure
+              dignissimos.
+              Explicabo ad minus ducimus nobis illo itaque?
+            </p>
+          </div>
+
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="w-full ">
+      <div class="container mx-auto px-2 py-12 bg-primary">
+        <h2 class="text-3xl font-bold text-center text-white mb-4 ">Stay Updated With the Fashion Products</h2>
+        <p class="text-blue-100 mx-auto max-w-md mb-6">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Fuga, ad ipsam accusamus pariatur delectus.</p>
+        <div class="flex mx-auto max-w-md">
+          <input type="email" placeholder="Your email address"
+            class="rounded-l-lg px-6 py-3 focus:outline-none flex-grow">
+          <button
+            class="text-white rounded-r-lg font-medium px-6 py-3 bg-secondary hover:bg-gray-900">Subscribe</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- contact form -->
+    <section class="w-full bg-white">
+      <div class="container mx-auto px-4 py-12">
+        <h2 class="text-3xl font-bold text-center text-gray-800 mb-10 ">Get In Touch</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-2">
+          <div>
+            <h3 class="text-xl font-semibold text-gray-800 mb-6">Contact Info</h3>
+            <div class="space-y-4">
+              <div class="flex flex-start">
+                <div class="bg-primary bg-opacity-10 px-3 py-2.5  rounded-full mr-4">
+                  <i class="fas fa-map-marker-alt text-primary"></i>
+                </div>
+                <div>
+                <h4 class="font-medium text-gray-800">Our Location</h4>
+                <p class="text-gray-600">Gaushal Marg, Biratnagar-10</p>
+                </div>
+              </div>
+              <div class="flex flex-start">
+                <div class="bg-primary bg-opacity-10 px-3 py-2.5  rounded-full mr-4">
+                  <i class="fas fa-map-marker-alt text-primary"></i>
+                </div>
+                <div>
+                <h4 class="font-medium text-gray-800">Phone number</h4>
+                <p class="text-gray-600">9702294378, 025-454610</p>
+                </div>
+              </div>
+              <div class="flex flex-start">
+                <div class="bg-primary bg-opacity-10 px-3 py-2.5  rounded-full mr-4">
+                  <i class="fas fa-map-marker-alt text-primary"></i>
+                </div>
+                <div>
+                <h4 class="font-medium text-gray-800">Email address</h4>
+                <p class="text-gray-600">nikeshrajbanshi.9800@gmail.com</p>
+                </div>
+              </div>
+              <div class="flex flex-start">
+                <div class="bg-primary bg-opacity-10 px-3 py-2.5  rounded-full mr-4">
+                  <i class="fas fa-map-marker-alt text-primary"></i>
+                </div>
+                <div>
+                <h4 class="font-medium text-gray-800">Working hours</h4>
+                <p class="text-gray-600">Sun-Fri 9:00 AM - 6:00PM </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div>
+            <h3 class="text-xl font-semibold text-gray-800 mb-6">Send Us a Message</h3>
+            <form action="/action" class="space-y-4">
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div>
+                  <label for="name" class="mb-1 text-gray-700 text-sm font-medium">Name</label>
+                  <input type="text"  id="name" class="w-full border border-gray-600 px-4 py-2 rounded-lg focus:outline-primary">
+                </div>
+                <div>
+                  <label for="email" class="mb-1 text-gray-700 text-sm font-medium">Email</label>
+                  <input type="email"  id="email" class="w-full border border-gray-600 px-4 py-2 rounded-lg focus:outline-primary">
+                </div>
+              </div>
+               <div>
+                <label for="sub" class="mb-1 text-gray-700 text-sm font-medium">Subject</label>
+                <input type="text"  id="sub" class="w-full border border-gray-600 px-4 py-2 rounded-lg focus:outline-primary">
+               </div>
+              <div>
+                 <label for="message">Message</label>
+               <textarea class="w-full border border-gray-600 px-4 py-2 rounded-lg focus:outline-primary"></textarea>
+              </div>
+              
+              <button type="submit" class="bg-primary hover:bg-secondary px-6 py-4 rounded-lg font-medium text-white">Send message</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- main ends -->
+
+
+
+  <footer class="bg-gray-900 pb-6 pt-12">
+    <div class="container mx-auto px-8 text-white ">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-4">
+        <div>
+          <h4 class="font-semibold text-lg mb-4 text-primary">BastraVerse</h4>
+           
+          <p class="text-gray-400 mb-5">Lorem ipsum dolor sit amet, consectetur adipisicing elit. </p>
+          <div class="flex space-x-3">
+            <a href="#" class="text-gray-400 hover:text-white transition duration-300 text-lg"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="text-gray-400 hover:text-white transition duration-300 text-lg"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="text-gray-400 hover:text-white transition duration-300 text-lg"><i class="fab fa-linkedin"></i></a>
+            <a href="#" class="text-gray-400 hover:text-white transition duration-300 text-lg"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4 class="font-semibold text-lg mb-4">Quick links</h4>
+          <div class="flex flex-col space-y-2">
+            <a href="#" class="text-gray-400 hover:text-white transition duration-300">Home</a>
+            <a href="#" class="text-gray-400 hover:text-white transition duration-300">About</a>
+            <a href="#" class="text-gray-400 hover:text-white transition duration-300">Products</a>
+            <a href="#" class="text-gray-400 hover:text-white transition duration-300">Blogs</a>
+            <a href="#" class="text-gray-400 hover:text-white transition duration-300">Contacts</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="font-semibold text-lg mb-4">Customer Service</h4>
+          <div class="flex flex-col space-y-2">
+            <a href="#" class="text-gray-400 hover:text-white transition duration-300">Privacy Policy</a>
+            <a href="#" class="text-gray-400 hover:text-white transition duration-300">Shipping Policy</a>
+            <a href="#" class="text-gray-400 hover:text-white transition duration-300">FAQs</a>
+            <a href="#" class="text-gray-400 hover:text-white transition duration-300">Customer Support</a>
+            
+          </div>
+        </div>
+        
+        <div>
+          <h4 class="font-semibold text-lg mb-4">We Accept</h4>
+          <div class="flex gap-2">
+            <div class="bg-white  p-2 rounded:lg">
+              <i class="fab fa-cc-visa text-2xl text-blue-800"></i>
+              <i class="fab fa-cc-mastercard text-2xl text-red-600"></i>
+              <i class="fab fa-cc-paypal text-2xl text-blue-600"></i>
+              <i class="fab fa-cc-apple-pay text-2xl text-black"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class=" border-t pt-4 text-gray-400 text-center">&copy;2025 BastraVerse. All rights reserved.</p>
+    </div>
+  </footer>
+
+
+
+</body>
+
+</html>
